@@ -1,1 +1,0 @@
-./tao-logo.svg is the logo that used in all generated readme files, which means if you change this it wiill change everywhere
